@@ -4,6 +4,10 @@
 
 https://balsongbiseo.web.app
 
+![주소 확인 화면: 사진에서 잘라 낸 손글씨와 읽어 낸 이름, 전화번호, 주소를 나란히 놓고 고치는 모습](screenshots/address-check.png)
+
+화면의 이름, 전화번호, 주소와 인식 결과는 모두 지어낸 예시입니다.
+
 ## 동작 방식
 
 - 서버 없이 브라우저에서 동작합니다.
@@ -18,6 +22,7 @@ https://balsongbiseo.web.app
 ```sh
 bun install
 bun run dev
+bun run test
 ```
 
 ## 빌드와 배포
