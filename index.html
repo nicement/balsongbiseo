@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-HHLHDXDSNN"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag("js", new Date());
+            // Local development and tests must not show up in the real statistics
+            if (location.hostname !== "localhost" && location.hostname !== "127.0.0.1") {
+                gtag("config", "G-HHLHDXDSNN");
+            }
+        </script>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>발송비서 - 택배 송장·손글씨 주소 사진을 엑셀로 변환</title>
+        <meta
+            name="description"
+            content="손글씨 메모·송장·주소록 사진을 AI가 읽어 택배 접수용 엑셀로 정리하고, 이메일 발송까지 한 번에 처리하는 발송비서입니다."
+        />
+        <meta
+            property="og:title"
+            content="발송비서 - 택배 송장·손글씨 주소 사진을 엑셀로 변환"
+        />
+        <meta
+            property="og:description"
+            content="손글씨 메모·송장·주소록 사진을 AI가 읽어 택배 접수용 엑셀로 정리하고, 이메일 발송까지 한 번에 처리하는 발송비서입니다."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://balsongbiseo.web.app/" />
+        <link rel="canonical" href="https://balsongbiseo.web.app/" />
+        <link rel="icon" href="/favicon.ico" sizes="48x48" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+            rel="stylesheet"
+        />
+        <meta
+            name="naver-site-verification"
+            content="081652af218c5fd01e0e566411a1faa204c59371"
+        />
+        <meta
+            name="google-site-verification"
+            content="PoV_tEQhqJ1KZMpgvAYz7nqq0JeyBSCvlV9MvC5W_fE"
+        />
+    </head>
+    <body
+        class="bg-neutral-50 text-neutral-900 antialiased font-sans selection:bg-neutral-800 selection:text-white"
+    >
+        <div id="root">
+            <!-- Static introduction for search engines and for the moment before the app loads; React replaces it on mount -->
+            <main
+                class="max-w-2xl mx-auto px-5 py-10 space-y-8 text-neutral-800 leading-relaxed"
+            >
+                <header class="space-y-3">
+                    <h1 class="text-2xl font-extrabold text-neutral-900">
+                        발송비서 - 택배 송장·손글씨 주소 사진을 엑셀로 변환
+                    </h1>
+                    <p>
+                        발송비서는 종이에 적은 택배 주소 메모, 택배 송장, 인쇄된
+                        주소록이나 엑셀 시트를 찍은 사진을 AI가 읽어 보내는
+                        분·받는 분의 이름, 전화번호, 주소를 택배 접수용 엑셀
+                        파일로 정리해 주는 무료 웹 도구입니다. 회원가입이나
+                        프로그램 설치 없이 휴대폰과 컴퓨터의 브라우저에서 바로
+                        사용할 수 있습니다.
+                    </p>
+                </header>
+
+                <section class="space-y-3">
+                    <h2 class="text-lg font-bold text-neutral-900">
+                        이런 분께 필요합니다
+                    </h2>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>
+                            전화나 문자로 받은 주문을 손글씨로 적어 두고, 택배
+                            접수할 때마다 주소를 다시 타이핑하는 농장·판매장
+                        </li>
+                        <li>
+                            명절 선물, 과일·농산물 직거래처럼 한 번에 여러
+                            곳으로 택배를 보내는 분
+                        </li>
+                        <li>
+                            택배 지점에 보낼 배송 목록 엑셀을 매번 직접 만드는
+                            분
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="space-y-3">
+                    <h2 class="text-lg font-bold text-neutral-900">
+                        사용 방법 3단계
+                    </h2>
+                    <ol class="list-decimal pl-5 space-y-1">
+                        <li>
+                            <strong>사진 등록</strong> - 주소가 적힌 종이나
+                            송장을 카메라로 찍거나 앨범에서 고릅니다. 여러 장을
+                            한 번에 올릴 수 있습니다.
+                        </li>
+                        <li>
+                            <strong>주소 확인</strong> - AI가 읽은 이름,
+                            전화번호, 주소를 원본 사진과 나란히 보면서 틀린
+                            글자만 고칩니다.
+                        </li>
+                        <li>
+                            <strong>엑셀·발송</strong> - 택배 접수용 엑셀 파일을
+                            내려받거나, 카카오톡·문자용 주소 텍스트를
+                            복사하거나, 택배 지점에 이메일로 보냅니다.
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="space-y-3">
+                    <h2 class="text-lg font-bold text-neutral-900">
+                        주요 기능
+                    </h2>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>
+                            손글씨 메모, 택배 송장 스티커, 인쇄된 배송 명단 표
+                            사진 인식
+                        </li>
+                        <li>전화번호 형식 자동 정리와 중복 주소 확인</li>
+                        <li>보내는 분 / 받는 분 2단계 헤더 엑셀(.xlsx) 생성</li>
+                        <li>엑셀 파일 열기 암호 설정</li>
+                        <li>네이버 메일·Gmail 발송용 본문 자동 작성</li>
+                    </ul>
+                </section>
+
+                <section class="space-y-3">
+                    <h2 class="text-lg font-bold text-neutral-900">
+                        자주 묻는 질문
+                    </h2>
+                    <h3 class="font-bold text-neutral-900">무료인가요?</h3>
+                    <p>
+                        발송비서 자체는 무료입니다. 사진 분석에는 본인의 Google
+                        Gemini API 키가 필요하며, 키는 Google AI Studio에서
+                        발급받을 수 있습니다.
+                    </p>
+                    <h3 class="font-bold text-neutral-900">
+                        고객 주소와 전화번호는 어디에 저장되나요?
+                    </h3>
+                    <p>
+                        발송비서는 운영 서버나 데이터베이스가 없어 사진과 주소
+                        목록을 수집하지 않습니다. 사진은 글자 인식을 위해 본인의
+                        API 키로 Google Gemini에 직접 전송되고, 정리된 주소
+                        목록은 사용 중인 기기의 브라우저에만 보관됩니다. 서비스
+                        개선을 위한 방문·이용 통계(Google 애널리틱스)에는 고객
+                        이름, 전화번호, 주소, 사진이 포함되지 않습니다.
+                    </p>
+                    <h3 class="font-bold text-neutral-900">
+                        손글씨도 인식되나요?
+                    </h3>
+                    <p>
+                        볼펜이나 연필로 쓴 메모도 인식합니다. 다만 흘려 쓴
+                        글씨는 틀릴 수 있으므로, 2단계에서 원본 사진과 비교해
+                        확인한 뒤 엑셀로 내보내는 것을 권장합니다.
+                    </p>
+                </section>
+            </main>
+        </div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>
